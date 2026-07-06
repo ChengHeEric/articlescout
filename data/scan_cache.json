@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Thundersnap v0.01: an undo button for everything",
+    "url": "https://github.com/tailscale/thundersnap/",
+    "current_score": 3,
+    "predicted": 31,
+    "has_content": true,
+    "suggestions": [
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "标题缺少权力词，尝试加入『essential』『proven』『ultimate』等",
+      "首段过长（2091词），建议缩短到 20-40 词快速抓住读者"
+    ]
+  },
+  {
+    "title": "Lost and Found",
+    "url": "https://walzr.com/lost-and-found",
+    "current_score": 2,
+    "predicted": 25,
+    "has_content": true,
+    "suggestions": [
+      "标题太短（<4词），尝试使用『数字 + 名词 + 结果』结构",
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击"
+    ]
+  },
+  {
+    "title": "New secrets from ancient Vesuvius scrolls",
+    "url": "https://www.cbsnews.com/news/ancient-scrolls-mount-vesuvius-eruption-ai-decoding/",
+    "current_score": 2,
+    "predicted": 25,
+    "has_content": true,
+    "suggestions": [
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "首段过长（525词），建议缩短到 20-40 词快速抓住读者"
+    ]
+  },
+  {
+    "title": "Self-Propelled Chainsaw Reduces Injuries",
+    "url": "https://hackaday.com/2022/12/25/self-propelled-chainsaw-reduces-injuries/",
+    "current_score": 2,
+    "predicted": 23,
+    "has_content": true,
+    "suggestions": [
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "标题缺少权力词，尝试加入『essential』『proven』『ultimate』等"
+    ]
+  },
+  {
+    "title": "Review: IodéOS offers a frictionless de-Googled Android experience – OSnews",
+    "url": "https://www.osnews.com/story/145312/review-iodeos-offers-a-frictionless-de-googled-android-experience/",
+    "current_score": 2,
+    "predicted": 19,
+    "has_content": true,
+    "suggestions": [
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "标题缺少权力词，尝试加入『essential』『proven』『ultimate』等"
+    ]
+  },
+  {
+    "title": "Scientists may have found how Alzheimer's kills brain cells",
+    "url": "https://www.sciencedaily.com/releases/2026/06/260626124701.htm",
+    "current_score": 4,
+    "predicted": 18,
+    "has_content": true,
+    "suggestions": [
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "标题缺少权力词，尝试加入『essential』『proven』『ultimate』等"
+    ]
+  },
+  {
+    "title": "NASA Leader Flew His Vintage Jet at DC Air Show over FAA Objections",
+    "url": "https://www.wsj.com/business/airlines/nasa-leader-flew-his-vintage-jet-at-dc-air-show-over-faa-objections-ab2e0e62",
+    "current_score": 1,
+    "predicted": 11,
+    "has_content": false,
+    "suggestions": [
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "标题缺少权力词，尝试加入『essential』『proven』『ultimate』等"
+    ]
+  },
+  {
+    "title": "NASA's newest invention could solve a major space exploration problem (2022)",
+    "url": "https://www.inverse.com/science/nasa-osam-1-satellite-repair-in-orbit",
+    "current_score": 1,
+    "predicted": 8,
+    "has_content": true,
+    "suggestions": [
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "标题缺少权力词，尝试加入『essential』『proven』『ultimate』等",
+      "首段过长（1606词），建议缩短到 20-40 词快速抓住读者"
+    ]
+  },
+  {
+    "title": "Kitirua Plains Lodge: Kenya's departure from traditional Safari architecture",
+    "url": "https://design-milk.com/luxury-frontiers-designs-a-lodge-that-belongs-to-its-landscape/",
+    "current_score": 1,
+    "predicted": 4,
+    "has_content": true,
+    "suggestions": [
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击",
+      "标题缺少权力词，尝试加入『essential』『proven』『ultimate』等"
+    ]
+  },
+  {
+    "title": "HN_submission_ready.md",
+    "url": "https://marketnow.site/",
+    "current_score": 1,
+    "predicted": 3,
+    "has_content": true,
+    "suggestions": [
+      "标题太短（<4词），尝试使用『数字 + 名词 + 结果』结构",
+      "标题不含数字，包含具体数字可提升点击率",
+      "标题不是问句，反问/设问句式通常更吸引点击"
+    ]
+  }
+]

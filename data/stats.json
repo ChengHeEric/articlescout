@@ -1,0 +1,12 @@
+{
+  "total_articles": 248,
+  "last_retrain_count": 248,
+  "retrain_count": 1,
+  "retrain_history": [
+    {
+      "at": "2026-07-05 21:11:38",
+      "total_articles": 248,
+      "threshold": 200
+    }
+  ]
+}
